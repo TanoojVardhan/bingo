@@ -1,0 +1,7 @@
+- [x] Project scaffolded: Next.js (App Router), TypeScript, Tailwind CSS, ESLint, src/ directory.
+- [ ] Supabase integration setup
+- [ ] Bingo grid UI and logic
+- [ ] Multiplayer game rooms (Supabase Realtime)
+- [ ] Responsive UI and BINGO progress
+- [ ] Extras: reset, confetti, timer, host controls
+- [ ] Documentation and run instructions
